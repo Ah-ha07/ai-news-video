@@ -1,0 +1,35 @@
+{
+  "title": "MacBook Air M5",
+  "hookText": "苹果M5来了！AI性能暴涨四倍",
+  "coreData": "AI性能 4x↑ · 9.5x vs M1",
+  "teamBadge": "Apple",
+  "contentScript": "十核CPU每个核心自带神经加速器，内存带宽一百五十三GB每秒，五百一十二G起步，续航十八小时，起售七千九，三月十一号正式开卖。",
+  "endCardText": "关注我，追最新AI硬件动态",
+  "brandName": "大舅AI日报",
+  "audioFile": "news_01.mp3",
+  "audioDurationMs": 31032,
+  "screenshot": "news_01.png",
+  "recording": "news_01_recording.mp4",
+  "slides": [
+    "slides/slide_01_hero.png",
+    "slides/slide_03_specs.png",
+    "slides/slide_04_performance.png"
+  ],
+  "subtitles": [
+    {
+      "start": 0,
+      "end": 9.2,
+      "text": "苹果M5版MacBook Air来了，AI性能比上一代快四倍，比初代快九点五倍。"
+    },
+    {
+      "start": 9.2,
+      "end": 25.5,
+      "text": "十核CPU每个核心自带神经加速器，内存带宽一百五十三GB每秒，五百一十二G起步，续航十八小时，起售七千九，三月十一号正式开卖。"
+    },
+    {
+      "start": 25.5,
+      "end": 31.0,
+      "text": "关注我，追最新AI硬件动态。"
+    }
+  ]
+}

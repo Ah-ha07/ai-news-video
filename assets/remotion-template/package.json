@@ -1,0 +1,21 @@
+{
+  "name": "ai-product-video",
+  "version": "1.0.0",
+  "description": "3:4 AI product news short video",
+  "scripts": {
+    "start": "npx remotion studio",
+    "render": "npx remotion render AIProductVideo"
+  },
+  "dependencies": {
+    "@remotion/cli": "^4.0.0",
+    "@remotion/transitions": "^4.0.0",
+    "remotion": "^4.0.0",
+    "react": "^18.0.0",
+    "react-dom": "^18.0.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.0.0",
+    "@types/react-dom": "^18.0.0",
+    "typescript": "^5.0.0"
+  }
+}
